@@ -16,20 +16,7 @@ Esta seção resume os conceitos matemáticos e estatísticos usados nas ferrame
 
 ### 📈 Fórmulas principais
 
-- **Taxa de Falha (Exponencial):**
-\[
-\lambda = \frac{1}{\text{MTBF}}
-\]
-
-- **MTTF (Weibull):**
-\[
-\text{MTTF} = \eta \cdot \Gamma\left(1 + \frac{1}{\beta}\right)
-\]
-
-- **Confiabilidade:**
-\[
-R(t) = e^{-\lambda t}
-\]
+![Taxa de Falha](https://latex.codecogs.com/svg.image?\lambda=\frac{1}{MTBF})
 
 ### 🛠️ Aplicações
 - Dimensionamento de ensaios de vida acelerada.
