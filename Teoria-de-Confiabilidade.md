@@ -15,8 +15,7 @@ Esta seção resume os conceitos matemáticos e estatísticos usados nas ferrame
 - Distribuição Normal
 
 ### 📈 Fórmulas principais
-
-![Taxa de Falha](https://latex.codecogs.com/svg.image?\lambda=\frac{1}{MTBF})
+![Taxa de Falha](https://latex.codecogs.com/png.image?\lambda=\frac{1}{MTBF})
 
 ### 🛠️ Aplicações
 - Dimensionamento de ensaios de vida acelerada.
